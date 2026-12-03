@@ -6,23 +6,23 @@ class Splitstream < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aprendomx/splitstream/releases/download/v1.2.2/splitstream-v1.2.2-macos-apple-silicon.tar.gz"
-      sha256 "1ef599c3c65ad951ea46fd6d81c6150272dd25c6f8c6f336dbee0d07c215a0e7"
+      url "https://github.com/aprendomx/splitstream/releases/download/v1.2.3/splitstream-v1.2.3-macos-apple-silicon.tar.gz"
+      sha256 "47aedcc7b75f99d39a79d02ae0c4875147b731cbb57037d23d5fb0dad5ac31c0"
     end
     on_intel do
-      url "https://github.com/aprendomx/splitstream/releases/download/v1.2.2/splitstream-v1.2.2-macos-intel.tar.gz"
-      sha256 "58d96d658276200b8d33d4f8b35365f6ce40e04b5f7d74e116002bfc3e0d05d7"
+      url "https://github.com/aprendomx/splitstream/releases/download/v1.2.3/splitstream-v1.2.3-macos-intel.tar.gz"
+      sha256 "2d5f6d8c754001165cb48328ad25e92aa26320f6f12bd7e9bb698e4b0de8dbb8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aprendomx/splitstream/releases/download/v1.2.2/splitstream-v1.2.2-linux-arm64.tar.gz"
-      sha256 "ed7fe37f7660741841a9a50d2f343ed6bb2cf20ff86c40faf7d0119502ba4fea"
+      url "https://github.com/aprendomx/splitstream/releases/download/v1.2.3/splitstream-v1.2.3-linux-arm64.tar.gz"
+      sha256 "18a847cf01023224e9fd171a78db6995158b87ee8b6ca35d5ae11a8e5e408bb6"
     end
     on_intel do
-      url "https://github.com/aprendomx/splitstream/releases/download/v1.2.2/splitstream-v1.2.2-linux-x86_64.tar.gz"
-      sha256 "148296c87d6ac46c336413f39c5741aeb454c9423506856fe3223f21c157c4eb"
+      url "https://github.com/aprendomx/splitstream/releases/download/v1.2.3/splitstream-v1.2.3-linux-x86_64.tar.gz"
+      sha256 "6ac57994c0f7d64dfd7eb7a7fe789ece3fa8990fbea5600df72797ed3e7e1613"
     end
   end
 
